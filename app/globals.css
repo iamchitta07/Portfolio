@@ -5,35 +5,78 @@ body {
   font-family: Arial, sans-serif;
 }
 main {
-  min-height: 100svh;
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+}
+.curtain {
+  position: absolute;
+  inset: 0;
   display: grid;
   justify-items: center;
   align-content: center;
   text-align: center;
-  padding: 2rem 5vw;
+  padding: 5vw;
+  background: #f9edda;
+  transition:
+    opacity 0.45s,
+    visibility 0.45s;
 }
-svg {
-  width: min(70vw, 21rem);
+.ready {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.curtain svg {
+  width: min(64vw, 18rem, 42vh);
   margin-bottom: 1.6rem;
 }
 h1 {
   font:
-    bold clamp(2.8rem, 6vw, 6rem)/1 Georgia,
+    bold clamp(2.2rem, 5vw, 5rem)/1 Georgia,
     serif;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.05em;
   text-wrap: balance;
 }
-p {
-  margin-top: 1rem;
+.curtain p {
+  margin: 1rem 0;
   color: #81422b;
-  font-size: clamp(1rem, 2vw, 1.35rem);
+  font-size: clamp(1rem, 2vw, 1.25rem);
 }
-small {
-  margin-top: 3rem;
-  font: 700 clamp(0.7rem, 1.3vw, 0.85rem) monospace;
+.curtain small {
+  font: 700 0.76rem monospace;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   color: #165954;
-  border-block: 1px solid #24746b66;
-  padding: 0.85rem 1rem;
+}
+.curtain button {
+  background: #165954;
+  color: white;
+  border-radius: 2rem;
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+}
+.inspector {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  max-height: 90%;
+  overflow: auto;
+  background: #172526ed;
+  color: #fff;
+  padding: 12px;
+  font: 13px/1.6 monospace;
+  border-radius: 8px;
+}
+.inspector label {
+  display: block;
+}
+.inspector select {
+  background: #284443;
+  padding: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .curtain {
+    transition: none;
+  }
 }
