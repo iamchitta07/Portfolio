@@ -1,0 +1,4884 @@
+{
+  "schemaVersion": "1.0.0",
+  "assets": {
+    "world": "desert_world.glb",
+    "explorer": "desert_explorer.glb",
+    "colliders": "desert_colliders.glb"
+  },
+  "units": "meters",
+  "coordinates": {
+    "blender": "Z up",
+    "gltf": "Y up",
+    "conversion": "(x,y,z) -> (x,z,-y)",
+    "bounds": "world AABB min/max, glTF XYZ",
+    "dimensions": "full lengths; use half extents for Rapier cuboids. Collider translations are centers. Mesh vertices are local. Identity rotation and unit scale. Cylinder axis +Y, radius in extras. Use local vertices for convex hulls and indexed triangles for ground."
+  },
+  "worldBounds": [
+    [
+      -71.84728240966797,
+      -9.135900497436523,
+      -50.66244888305664
+    ],
+    [
+      72.23015594482422,
+      27.662986755371094,
+      61.349021911621094
+    ]
+  ],
+  "worldDimensions": [
+    144.0774383544922,
+    36.79888916015625,
+    112.011474609375
+  ],
+  "blenderDimensions": [
+    144.0774383544922,
+    112.011474609375,
+    36.79888916015625
+  ],
+  "playerSpawn": {
+    "blender": [
+      -4.5,
+      -15.0,
+      0.003000000026077032
+    ],
+    "gltf": [
+      -4.5,
+      0.003000000026077032,
+      15
+    ]
+  },
+  "character": {
+    "forwardBlender": [
+      0,
+      -1,
+      0
+    ],
+    "forwardGLTF": [
+      0,
+      0,
+      1
+    ],
+    "spawnFacingGLTF": [
+      0,
+      0,
+      -1
+    ],
+    "spawnYawRadians": 3.141592653589793,
+    "bounds": [
+      [
+        -0.39500001072883606,
+        0.0,
+        -0.3540000021457672
+      ],
+      [
+        0.39500001072883606,
+        1.8040000200271606,
+        0.3540000021457672
+      ]
+    ],
+    "controller": {
+      "type": "kinematic",
+      "height": 1.8,
+      "radius": 0.4,
+      "cylinderHalfHeight": 0.5,
+      "centerOffset": [
+        0,
+        0.9,
+        0
+      ],
+      "walkSpeed": 4,
+      "runSpeed": 6.5,
+      "gravity": -9.81,
+      "maxSlopeDegrees": 45,
+      "stepHeight": 0.25,
+      "jumpEnabled": false
+    }
+  },
+  "interactions": [
+    {
+      "name": "INTERACT_ABOUT_ME",
+      "position": {
+        "blender": [
+          -11.5,
+          -26.5,
+          0.003000000026077032
+        ],
+        "gltf": [
+          -11.5,
+          0.003000000026077032,
+          26.5
+        ]
+      },
+      "sensor": true,
+      "radius": 1.5,
+      "section_id": "ABOUT_ME",
+      "interaction_radius": 1.5
+    },
+    {
+      "name": "INTERACT_CONTACT",
+      "position": {
+        "blender": [
+          21.0,
+          -14.5,
+          0.003000000026077032
+        ],
+        "gltf": [
+          21,
+          0.003000000026077032,
+          14.5
+        ]
+      },
+      "sensor": true,
+      "radius": 1.5,
+      "section_id": "CONTACT",
+      "interaction_radius": 1.5
+    },
+    {
+      "name": "INTERACT_INTRODUCTION",
+      "position": {
+        "blender": [
+          -6.0,
+          -18.5,
+          0.0430000014603138
+        ],
+        "gltf": [
+          -6,
+          0.0430000014603138,
+          18.5
+        ]
+      },
+      "sensor": true,
+      "radius": 1.5,
+      "section_id": "INTRODUCTION",
+      "interaction_radius": 1.5
+    },
+    {
+      "name": "INTERACT_PROJECTS",
+      "position": {
+        "blender": [
+          12.5,
+          1.0,
+          0.05299999937415123
+        ],
+        "gltf": [
+          12.5,
+          0.05299999937415123,
+          -1
+        ]
+      },
+      "sensor": true,
+      "radius": 1.5,
+      "section_id": "PROJECTS",
+      "interaction_radius": 1.5
+    },
+    {
+      "name": "INTERACT_TECHNICAL_SKILLS",
+      "position": {
+        "blender": [
+          -23.0,
+          7.0,
+          0.06300000101327896
+        ],
+        "gltf": [
+          -23,
+          0.06300000101327896,
+          -7
+        ]
+      },
+      "sensor": true,
+      "radius": 1.5,
+      "section_id": "TECHNICAL_SKILLS",
+      "interaction_radius": 1.5
+    }
+  ],
+  "camera": {
+    "name": "CAM_Portfolio_Gameplay",
+    "mode": "orthographic smooth follow",
+    "blenderPosition": [
+      20.5,
+      -40.0,
+      35.35833740234375
+    ],
+    "gltfPosition": [
+      20.5,
+      35.35833740234375,
+      40.0
+    ],
+    "offsetGLTF": [
+      25.0,
+      35.35533905029297,
+      25.0
+    ],
+    "directionGLTF": [
+      -0.4999999701976776,
+      -0.7071068286895752,
+      -0.5
+    ],
+    "azimuthDegrees": 45,
+    "downDegrees": 45,
+    "orthographicWidth": 36.0,
+    "zoomWidthRange": [
+      24,
+      36
+    ],
+    "obstructionCandidates": [
+      "Crate_i05",
+      "DesertHouse_13",
+      "MarketStall_06",
+      "MarketStall_08",
+      "MarketStall_09",
+      "PF3_Courier_Tower",
+      "PalmTree_i03",
+      "PalmTree_i15",
+      "PalmTree_i19"
+    ],
+    "hitsByRoute": {
+      "INTRODUCTION": [],
+      "PROJECTS": [
+        "DesertHouse_13",
+        "MarketStall_08",
+        "MarketStall_09",
+        "PalmTree_i15"
+      ],
+      "TECHNICAL_SKILLS": [
+        "Crate_i05",
+        "DesertHouse_13",
+        "MarketStall_06",
+        "PalmTree_i03"
+      ],
+      "ABOUT_ME": [
+        "PalmTree_i19"
+      ],
+      "CONTACT": [
+        "DesertHouse_13",
+        "PF3_Courier_Tower"
+      ]
+    }
+  },
+  "colliders": [
+    {
+      "name": "COL_Barrel_01",
+      "translation": [
+        -1.7999999523162842,
+        0.44999998807907104,
+        -8.667499542236328
+      ],
+      "dimensions": [
+        0.9000000953674316,
+        0.8999999761581421,
+        0.8774375915527344
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_01",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i01",
+      "translation": [
+        -2.1500000953674316,
+        0.4607405662536621,
+        -9.033732414245605
+      ],
+      "dimensions": [
+        0.9211750030517578,
+        0.9214811325073242,
+        0.9033641815185547
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i01",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i02",
+      "translation": [
+        15.199999809265137,
+        0.4614894986152649,
+        -7.629840850830078
+      ],
+      "dimensions": [
+        0.9229335784912109,
+        0.9229789972305298,
+        0.9018211364746094
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i02",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i03",
+      "translation": [
+        -4.399999618530273,
+        0.505666971206665,
+        2.1363558769226074
+      ],
+      "dimensions": [
+        1.0040452480316162,
+        1.01133394241333,
+        1.0058412551879883
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i03",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i04",
+      "translation": [
+        -3.049999952316284,
+        0.5810035467147827,
+        7.93503475189209
+      ],
+      "dimensions": [
+        1.1617474555969238,
+        1.1620070934295654,
+        1.1380844116210938
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i04",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i05",
+      "translation": [
+        7.449999809265137,
+        0.518792450428009,
+        5.61556339263916
+      ],
+      "dimensions": [
+        1.0375442504882812,
+        1.0375851392745972,
+        1.0135822296142578
+      ],
+      "triangles": 56,
+      "source_object": "Barrel_i05",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i06",
+      "translation": [
+        -33.70000076293945,
+        0.40899282693862915,
+        13.428520202636719
+      ],
+      "dimensions": [
+        0.8179473876953125,
+        0.8179856538772583,
+        0.7991485595703125
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i06",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i07",
+      "translation": [
+        -29.200000762939453,
+        0.47051191329956055,
+        17.396038055419922
+      ],
+      "dimensions": [
+        0.924560546875,
+        0.9410238265991211,
+        0.9403762817382812
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i07",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i08",
+      "translation": [
+        -17.049999237060547,
+        0.5074664354324341,
+        -0.3051937222480774
+      ],
+      "dimensions": [
+        0.9918632507324219,
+        1.0149331092834473,
+        1.01487398147583
+      ],
+      "triangles": 60,
+      "source_object": "Barrel_i08",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i09",
+      "translation": [
+        6.699999809265137,
+        0.5306519269943237,
+        -13.733713150024414
+      ],
+      "dimensions": [
+        1.0599431991577148,
+        1.0613040924072266,
+        1.0453224182128906
+      ],
+      "triangles": 56,
+      "source_object": "Barrel_i09",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i10",
+      "translation": [
+        21.299999237060547,
+        0.46560782194137573,
+        23.316795349121094
+      ],
+      "dimensions": [
+        0.9207267761230469,
+        0.931215763092041,
+        0.9286575317382812
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i10",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Barrel_i11",
+      "translation": [
+        -35.79999923706055,
+        0.5502198934555054,
+        3.051936149597168
+      ],
+      "dimensions": [
+        1.09375,
+        1.1004400253295898,
+        1.0932865142822266
+      ],
+      "triangles": 52,
+      "source_object": "Barrel_i11",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Cart_01",
+      "translation": [
+        -11.196571350097656,
+        1.3343123197555542,
+        -5.275254249572754
+      ],
+      "dimensions": [
+        5.402275085449219,
+        2.736375093460083,
+        3.8520257472991943
+      ],
+      "triangles": 56,
+      "source_object": "Cart_01",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_01",
+      "translation": [
+        -6.400000095367432,
+        0.4099999964237213,
+        -8.850615501403809
+      ],
+      "dimensions": [
+        0.9200000762939453,
+        0.8800000548362732,
+        0.9200000762939453
+      ],
+      "triangles": 12,
+      "source_object": "Crate_01",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i01",
+      "translation": [
+        -6.199999809265137,
+        0.46736109256744385,
+        -9.277887344360352
+      ],
+      "dimensions": [
+        1.409311294555664,
+        1.0031166076660156,
+        1.409311294555664
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i01",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i02",
+      "translation": [
+        -21.049999237060547,
+        0.37595945596694946,
+        -12.207745552062988
+      ],
+      "dimensions": [
+        1.0905189514160156,
+        0.806937575340271,
+        1.0905189514160156
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i02",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i03",
+      "translation": [
+        14.699999809265137,
+        0.51605224609375,
+        -8.240228652954102
+      ],
+      "dimensions": [
+        1.2904987335205078,
+        1.1076242923736572,
+        1.2904987335205078
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i03",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i04",
+      "translation": [
+        -4.800000190734863,
+        0.4745977520942688,
+        2.441549062728882
+      ],
+      "dimensions": [
+        1.1617908477783203,
+        1.0186488628387451,
+        1.1617908477783203
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i04",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i05",
+      "translation": [
+        -2.9000000953674316,
+        0.5232619047164917,
+        4.57790470123291
+      ],
+      "dimensions": [
+        1.1823701858520508,
+        1.1230988502502441,
+        1.1823701858520508
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i05",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i06",
+      "translation": [
+        -3.799999713897705,
+        0.40797221660614014,
+        7.324647426605225
+      ],
+      "dimensions": [
+        1.0782954692840576,
+        0.875647783279419,
+        1.0782957077026367
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i06",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i07",
+      "translation": [
+        -4.199999809265137,
+        0.45894259214401245,
+        6.714260101318359
+      ],
+      "dimensions": [
+        1.3926877975463867,
+        0.9850476980209351,
+        1.3926877975463867
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i07",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i08",
+      "translation": [
+        6.599999904632568,
+        0.37228867411613464,
+        5.493485450744629
+      ],
+      "dimensions": [
+        0.9263038635253906,
+        0.799058735370636,
+        0.9263038635253906
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i08",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i09",
+      "translation": [
+        10.199999809265137,
+        0.47188395261764526,
+        -0.3051937222480774
+      ],
+      "dimensions": [
+        1.0939884185791016,
+        1.012824296951294,
+        1.0939881801605225
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i09",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i10",
+      "translation": [
+        -0.4000000059604645,
+        0.4849398732185364,
+        15.564875602722168
+      ],
+      "dimensions": [
+        1.3140552043914795,
+        1.0408467054367065,
+        1.3140544891357422
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i10",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i11",
+      "translation": [
+        -33.20000076293945,
+        0.4798673391342163,
+        14.038908004760742
+      ],
+      "dimensions": [
+        1.4444808959960938,
+        1.0299593210220337,
+        1.4444808959960938
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i11",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i12",
+      "translation": [
+        -30.049999237060547,
+        0.466198205947876,
+        17.396038055419922
+      ],
+      "dimensions": [
+        1.2164649963378906,
+        1.0006206035614014,
+        1.2164649963378906
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i12",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i13",
+      "translation": [
+        -24.299999237060547,
+        0.4295412600040436,
+        0
+      ],
+      "dimensions": [
+        1.0514678955078125,
+        0.921942412853241,
+        1.0514699220657349
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i13",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i14",
+      "translation": [
+        -22.299999237060547,
+        0.49565285444259644,
+        0.30519360303878784
+      ],
+      "dimensions": [
+        1.4967918395996094,
+        1.0638405084609985,
+        1.496793270111084
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i14",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i15",
+      "translation": [
+        -5.800000190734863,
+        0.41984277963638306,
+        -1.8311617374420166
+      ],
+      "dimensions": [
+        1.164107322692871,
+        0.9011261463165283,
+        1.1641072034835815
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i15",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i16",
+      "translation": [
+        -7.300000190734863,
+        0.39973267912864685,
+        -14.64929485321045
+      ],
+      "dimensions": [
+        0.9531326293945312,
+        0.8579628467559814,
+        0.9531326293945312
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i16",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i17",
+      "translation": [
+        6.949999809265137,
+        0.42180246114730835,
+        -11.29216480255127
+      ],
+      "dimensions": [
+        1.0900602340698242,
+        0.9053322076797485,
+        1.0900592803955078
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i17",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i18",
+      "translation": [
+        24.950000762939453,
+        0.5093077421188354,
+        -7.93503475189209
+      ],
+      "dimensions": [
+        1.4520072937011719,
+        1.0931484699249268,
+        1.4520092010498047
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i18",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i19",
+      "translation": [
+        22.450000762939453,
+        0.5141233205795288,
+        23.499910354614258
+      ],
+      "dimensions": [
+        1.2086524963378906,
+        1.1034841537475586,
+        1.2086524963378906
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i19",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i20",
+      "translation": [
+        -31.049999237060547,
+        0.45585897564888,
+        6.714260101318359
+      ],
+      "dimensions": [
+        1.2856559753417969,
+        0.9784290790557861,
+        1.2856578826904297
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i20",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Crate_i21",
+      "translation": [
+        32.131065368652344,
+        0.3991081416606903,
+        8.240228652954102
+      ],
+      "dimensions": [
+        1.0703659057617188,
+        0.8566225171089172,
+        1.070366382598877
+      ],
+      "triangles": 12,
+      "source_object": "Crate_i21",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_01",
+      "translation": [
+        -25.860000610351562,
+        3.0973424911499023,
+        -13.149884223937988
+      ],
+      "dimensions": [
+        7.059999465942383,
+        6.194684982299805,
+        5.986600875854492
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_01",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_02",
+      "translation": [
+        -12.984999656677246,
+        3.0973424911499023,
+        -18.18558120727539
+      ],
+      "dimensions": [
+        10.010000228881836,
+        6.194684982299805,
+        5.3151750564575195
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_02",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_03",
+      "translation": [
+        -10.699999809265137,
+        1.876929759979248,
+        -11.379762649536133
+      ],
+      "dimensions": [
+        5.439999103546143,
+        3.753859519958496,
+        2.324277877807617
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_03",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_04",
+      "translation": [
+        1.3999998569488525,
+        3.047342538833618,
+        -18.826486587524414
+      ],
+      "dimensions": [
+        9.979999542236328,
+        6.094685077667236,
+        4.765827178955078
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_04",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_05",
+      "translation": [
+        -3,
+        3.4460318088531494,
+        -12.936248779296875
+      ],
+      "dimensions": [
+        5.780000686645508,
+        6.892064094543457,
+        5.803484916687012
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_05",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_06",
+      "translation": [
+        10.949999809265137,
+        3.4460318088531494,
+        -12.753133773803711
+      ],
+      "dimensions": [
+        6.680000305175781,
+        6.892064094543457,
+        5.803485870361328
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_06",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_07",
+      "translation": [
+        -35.400001525878906,
+        3.0973424911499023,
+        -0.7895424365997314
+      ],
+      "dimensions": [
+        6.5800018310546875,
+        6.194684982299805,
+        5.925562858581543
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_07",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_08",
+      "translation": [
+        -31.22500228881836,
+        1.9205158948898315,
+        3.9409594535827637
+      ],
+      "dimensions": [
+        4.290002822875977,
+        3.841032028198242,
+        3.5450525283813477
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_08",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_09",
+      "translation": [
+        -11.475000381469727,
+        4.317755699157715,
+        2.486548900604248
+      ],
+      "dimensions": [
+        10.029999732971191,
+        8.63551139831543,
+        8.815422058105469
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_09",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_10",
+      "translation": [
+        -10.350000381469727,
+        4.921547889709473,
+        9.82723617553711
+      ],
+      "dimensions": [
+        10.279999732971191,
+        9.843095779418945,
+        8.603344917297363
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_10",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_11",
+      "translation": [
+        -29.10000228881836,
+        3.0973424911499023,
+        14.531179428100586
+      ],
+      "dimensions": [
+        7.780000686645508,
+        6.194684982299805,
+        6.413872718811035
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_11",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_12",
+      "translation": [
+        -20.875,
+        3.7447214126586914,
+        9.95327377319336
+      ],
+      "dimensions": [
+        10.330000877380371,
+        7.489442825317383,
+        5.925562858581543
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_12",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_13",
+      "translation": [
+        8.550000190734863,
+        4.1805830001831055,
+        18.437658309936523
+      ],
+      "dimensions": [
+        11.680000305175781,
+        8.361166000366211,
+        8.00088119506836
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_13",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_14",
+      "translation": [
+        19.75,
+        2.487136125564575,
+        19.92914581298828
+      ],
+      "dimensions": [
+        12.279999732971191,
+        4.97427225112915,
+        4.635826110839844
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_14",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_15",
+      "translation": [
+        20.060001373291016,
+        3.5332043170928955,
+        6.775299072265625
+      ],
+      "dimensions": [
+        14.960000991821289,
+        7.066409111022949,
+        10.434507369995117
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_15",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_DesertHouse_16",
+      "translation": [
+        35.525001525878906,
+        2.6614809036254883,
+        6.972895622253418
+      ],
+      "dimensions": [
+        4.029998779296875,
+        5.322961807250977,
+        3.505052089691162
+      ],
+      "triangles": 12,
+      "source_object": "DesertHouse_16",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Fountain_01",
+      "translation": [
+        2.6500000953674316,
+        1.4499999284744263,
+        -2.563626527786255
+      ],
+      "dimensions": [
+        6.59999942779541,
+        2.9000003337860107,
+        6.599999904632568
+      ],
+      "triangles": 156,
+      "source_object": "Fountain_01",
+      "collider_type": "convex_hull",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Ground",
+      "translation": [
+        0.5,
+        1.45269775390625,
+        5.5
+      ],
+      "dimensions": [
+        143.0,
+        4.481193542480469,
+        111.0
+      ],
+      "triangles": 18792,
+      "source_object": "Terrain_Sand",
+      "collider_type": "trimesh",
+      "collision_group": "TERRAIN",
+      "is_static": true,
+      "surface_sources": "Plaza_Paving,Road_West,Road_Gate,Terrain_Sand"
+    },
+    {
+      "name": "COL_MarketStall_01",
+      "translation": [
+        12.516748428344727,
+        1.501863718032837,
+        11.1435546875
+      ],
+      "dimensions": [
+        3.325472831726074,
+        3.622739791870117,
+        2.1738147735595703
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_01",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_02",
+      "translation": [
+        10.524999618530273,
+        1.524999976158142,
+        -7.348987579345703
+      ],
+      "dimensions": [
+        3.789999008178711,
+        3.049999952316284,
+        1.893237590789795
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_02",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_03",
+      "translation": [
+        1.2999999523162842,
+        1.625,
+        -14.001046180725098
+      ],
+      "dimensions": [
+        2.1399998664855957,
+        3.25,
+        3.1750526428222656
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_03",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_04",
+      "translation": [
+        -16.9617862701416,
+        1.524999976158142,
+        -13.796066284179688
+      ],
+      "dimensions": [
+        2.8046226501464844,
+        3.049999952316284,
+        2.5104379653930664
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_04",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_05",
+      "translation": [
+        -25.174999237060547,
+        1.524999976158142,
+        -2.5132102966308594
+      ],
+      "dimensions": [
+        3.3899993896484375,
+        3.049999952316284,
+        2.503626585006714
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_05",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_06",
+      "translation": [
+        -7.59999942779541,
+        1.625,
+        -2.0069363117218018
+      ],
+      "dimensions": [
+        2.3399996757507324,
+        3.25,
+        2.991936206817627
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_06",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_07",
+      "translation": [
+        -10.324999809265137,
+        2.0250000953674316,
+        1.8493211269378662
+      ],
+      "dimensions": [
+        2.789999008178711,
+        4.050000190734863,
+        2.2594714164733887
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_07",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_08",
+      "translation": [
+        11.949999809265137,
+        1.524999976158142,
+        1.6984621286392212
+      ],
+      "dimensions": [
+        2.9399986267089844,
+        3.049999952316284,
+        2.381549119949341
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_08",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_09",
+      "translation": [
+        6.050000190734863,
+        1.625,
+        10.200809478759766
+      ],
+      "dimensions": [
+        4.039999485015869,
+        3.25,
+        1.7711620330810547
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_09",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_10",
+      "translation": [
+        17.573102951049805,
+        1.9249999523162842,
+        -9.342568397521973
+      ],
+      "dimensions": [
+        2.777690887451172,
+        3.8499999046325684,
+        3.609769821166992
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_10",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_11",
+      "translation": [
+        16.252338409423828,
+        1.625,
+        -4.182415962219238
+      ],
+      "dimensions": [
+        2.886054039001465,
+        3.25,
+        3.261636734008789
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_11",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_12",
+      "translation": [
+        -12.024999618530273,
+        1.4249999523162842,
+        15.879415512084961
+      ],
+      "dimensions": [
+        3.25,
+        2.8499999046325684,
+        2.0853166580200195
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_12",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_13",
+      "translation": [
+        -27.100000381469727,
+        1.375,
+        -9.341493606567383
+      ],
+      "dimensions": [
+        2.5999984741210938,
+        2.75,
+        1.474928855895996
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_13",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_14",
+      "translation": [
+        -7.600000381469727,
+        1.4249999523162842,
+        13.801166534423828
+      ],
+      "dimensions": [
+        2.4000000953674316,
+        2.8499999046325684,
+        1.2307748794555664
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_14",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_15",
+      "translation": [
+        1.274999976158142,
+        1.4249999523162842,
+        18.287513732910156
+      ],
+      "dimensions": [
+        1.8500001430511475,
+        2.8499999046325684,
+        2.8788204193115234
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_15",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_MarketStall_16",
+      "translation": [
+        35.59016418457031,
+        1.375,
+        12.362028121948242
+      ],
+      "dimensions": [
+        2.1214256286621094,
+        2.75,
+        2.573784828186035
+      ],
+      "triangles": 12,
+      "source_object": "MarketStall_16",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Minaret_01",
+      "translation": [
+        18.950000762939453,
+        8.450613975524902,
+        -15.564875602722168
+      ],
+      "dimensions": [
+        1.9000015258789062,
+        16.901227951049805,
+        1.8999996185302734
+      ],
+      "triangles": 12,
+      "source_object": "Minaret_01",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Minaret_02",
+      "translation": [
+        31.299999237060547,
+        6.837925910949707,
+        -12.69605541229248
+      ],
+      "dimensions": [
+        1.9000015258789062,
+        13.675851821899414,
+        1.8999996185302734
+      ],
+      "triangles": 12,
+      "source_object": "Minaret_02",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mosque_Main",
+      "translation": [
+        25.024999618530273,
+        4.267755031585693,
+        -13.932279586791992
+      ],
+      "dimensions": [
+        12.329998016357422,
+        8.535510063171387,
+        10.159454345703125
+      ],
+      "triangles": 12,
+      "source_object": "Mosque_Main",
+      "collider_type": "cuboid",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i03",
+      "translation": [
+        53.14497375488281,
+        -0.9317593574523926,
+        -24.076152801513672
+      ],
+      "dimensions": [
+        16.21215057373047,
+        9.863518714904785,
+        20.17894744873047
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i03",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i04",
+      "translation": [
+        46.30448913574219,
+        -2.5679502487182617,
+        -35.71807098388672
+      ],
+      "dimensions": [
+        14.023696899414062,
+        13.135900497436523,
+        13.079093933105469
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i04",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i05",
+      "translation": [
+        33.35869216918945,
+        -0.3297557830810547,
+        -36.11391830444336
+      ],
+      "dimensions": [
+        17.890365600585938,
+        8.65951156616211,
+        16.743812561035156
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i05",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i06",
+      "translation": [
+        12.874398231506348,
+        0.3388131856918335,
+        -38.02793884277344
+      ],
+      "dimensions": [
+        10.866083145141602,
+        7.322373390197754,
+        15.236557006835938
+      ],
+      "triangles": 32,
+      "source_object": "Mountain_i06",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i07",
+      "translation": [
+        21.440475463867188,
+        0.49238765239715576,
+        -35.471702575683594
+      ],
+      "dimensions": [
+        10.631935119628906,
+        7.015224456787109,
+        12.207658767700195
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i07",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i08",
+      "translation": [
+        -0.9525113105773926,
+        -0.12288212776184082,
+        -37.31304931640625
+      ],
+      "dimensions": [
+        17.970314025878906,
+        8.245763778686523,
+        18.147706985473633
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i08",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i09",
+      "translation": [
+        -12.367847442626953,
+        -0.35954952239990234,
+        -39.06438446044922
+      ],
+      "dimensions": [
+        15.986656188964844,
+        8.719099044799805,
+        16.117713928222656
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i09",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i10",
+      "translation": [
+        -23.853376388549805,
+        -0.7976222038269043,
+        -34.388221740722656
+      ],
+      "dimensions": [
+        11.321296691894531,
+        9.595244407653809,
+        14.049348831176758
+      ],
+      "triangles": 44,
+      "source_object": "Mountain_i10",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i15",
+      "translation": [
+        -49.09812545776367,
+        -1.8613042831420898,
+        -7.701443195343018
+      ],
+      "dimensions": [
+        24.3558349609375,
+        11.72260856628418,
+        18.577360153198242
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i15",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i16",
+      "translation": [
+        -56.44053268432617,
+        -0.23740363121032715,
+        5.058862209320068
+      ],
+      "dimensions": [
+        15.996330261230469,
+        8.474807739257812,
+        12.4616117477417
+      ],
+      "triangles": 36,
+      "source_object": "Mountain_i16",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i17",
+      "translation": [
+        -55.13210678100586,
+        -1.9764924049377441,
+        16.29239273071289
+      ],
+      "dimensions": [
+        20.01696014404297,
+        11.952984809875488,
+        20.276161193847656
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i17",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i18",
+      "translation": [
+        -47.046165466308594,
+        -0.9021022319793701,
+        23.87696075439453
+      ],
+      "dimensions": [
+        12.0718994140625,
+        9.804204940795898,
+        14.810859680175781
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i18",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i19",
+      "translation": [
+        -39.874908447265625,
+        -0.6516468524932861,
+        35.698890686035156
+      ],
+      "dimensions": [
+        18.14299201965332,
+        9.303293228149414,
+        17.199234008789062
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i19",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i20",
+      "translation": [
+        -26.694156646728516,
+        -0.0490260124206543,
+        39.321075439453125
+      ],
+      "dimensions": [
+        14.234176635742188,
+        8.098052024841309,
+        13.225265502929688
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i20",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i21",
+      "translation": [
+        -9.751395225524902,
+        -0.7688202857971191,
+        43.30366897583008
+      ],
+      "dimensions": [
+        11.156240463256836,
+        9.537640571594238,
+        16.286392211914062
+      ],
+      "triangles": 32,
+      "source_object": "Mountain_i21",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i22",
+      "translation": [
+        -0.49111008644104004,
+        -1.0843453407287598,
+        47.617591857910156
+      ],
+      "dimensions": [
+        10.934286117553711,
+        10.16869068145752,
+        13.4984130859375
+      ],
+      "triangles": 32,
+      "source_object": "Mountain_i22",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i23",
+      "translation": [
+        13.09662914276123,
+        -2.0796866416931152,
+        47.4859619140625
+      ],
+      "dimensions": [
+        18.277002334594727,
+        12.15937328338623,
+        18.252334594726562
+      ],
+      "triangles": 44,
+      "source_object": "Mountain_i23",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i24",
+      "translation": [
+        25.215709686279297,
+        0.28877246379852295,
+        44.68171691894531
+      ],
+      "dimensions": [
+        13.087207794189453,
+        7.422454833984375,
+        12.949302673339844
+      ],
+      "triangles": 32,
+      "source_object": "Mountain_i24",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i25",
+      "translation": [
+        36.420711517333984,
+        -0.5335211753845215,
+        39.75674057006836
+      ],
+      "dimensions": [
+        17.141311645507812,
+        9.067042350769043,
+        23.08533477783203
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i25",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i26",
+      "translation": [
+        48.081478118896484,
+        -1.1823086738586426,
+        33.94563293457031
+      ],
+      "dimensions": [
+        19.326339721679688,
+        10.364617347717285,
+        21.529098510742188
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i26",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i27",
+      "translation": [
+        56.02558135986328,
+        -1.477445363998413,
+        25.617382049560547
+      ],
+      "dimensions": [
+        19.141036987304688,
+        10.954891204833984,
+        12.627864837646484
+      ],
+      "triangles": 32,
+      "source_object": "Mountain_i27",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i28",
+      "translation": [
+        51.91869354248047,
+        0.0020171403884887695,
+        15.157184600830078
+      ],
+      "dimensions": [
+        11.657150268554688,
+        7.995965957641602,
+        12.280715942382812
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i28",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Mountain_i29",
+      "translation": [
+        55.351539611816406,
+        -1.6713407039642334,
+        2.7457618713378906
+      ],
+      "dimensions": [
+        19.1685791015625,
+        11.342681884765625,
+        19.080171585083008
+      ],
+      "triangles": 40,
+      "source_object": "Mountain_i29",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_PalmTree_i00",
+      "translation": [
+        -23.031648635864258,
+        1.1977031230926514,
+        -26.516447067260742
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i00",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i01",
+      "translation": [
+        -15.733064651489258,
+        1.1969261169433594,
+        -23.920413970947266
+      ],
+      "dimensions": [
+        0.6400003433227539,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i01",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i02",
+      "translation": [
+        -35.33765411376953,
+        1.1976845264434814,
+        -5.93612813949585
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6400003433227539
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i02",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i03",
+      "translation": [
+        -16.30339241027832,
+        1.1979751586914062,
+        -5.4605326652526855
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6400003433227539
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i03",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i04",
+      "translation": [
+        -18.56880760192871,
+        1.1967387199401855,
+        -2.18275785446167
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399998664855957
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i04",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i05",
+      "translation": [
+        -20.506711959838867,
+        1.19771409034729,
+        -0.36181455850601196
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399999856948853
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i05",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i06",
+      "translation": [
+        -42.489906311035156,
+        1.1978845596313477,
+        6.457411289215088
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6400003433227539
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i06",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i07",
+      "translation": [
+        -43.582244873046875,
+        1.1967449188232422,
+        14.783754348754883
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i07",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i08",
+      "translation": [
+        -5.9159393310546875,
+        1.1978189945220947,
+        -19.148897171020508
+      ],
+      "dimensions": [
+        0.6400003433227539,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i08",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i09",
+      "translation": [
+        20.32452964782715,
+        1.197805404663086,
+        -25.76982307434082
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i09",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i10",
+      "translation": [
+        6.739095687866211,
+        1.1970350742340088,
+        -22.93387222290039
+      ],
+      "dimensions": [
+        0.6400003433227539,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i10",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i11",
+      "translation": [
+        16.656932830810547,
+        1.1977436542510986,
+        -20.69339370727539
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i11",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i12",
+      "translation": [
+        35.07712173461914,
+        1.1977243423461914,
+        -19.699357986450195
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i12",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i13",
+      "translation": [
+        38.6187629699707,
+        1.1966307163238525,
+        -14.446708679199219
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i13",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i14",
+      "translation": [
+        30.54209327697754,
+        1.1978764533996582,
+        -2.9215025901794434
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399998664855957
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i14",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i15",
+      "translation": [
+        15.65578556060791,
+        1.1980571746826172,
+        0.7152380347251892
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399999856948853
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i15",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i16",
+      "translation": [
+        40.893653869628906,
+        1.1965947151184082,
+        4.610477447509766
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6400003433227539
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i16",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i17",
+      "translation": [
+        26.431392669677734,
+        1.19777512550354,
+        17.289358139038086
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i17",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i18",
+      "translation": [
+        29.8066463470459,
+        1.1980535984039307,
+        18.032516479492188
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i18",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i19",
+      "translation": [
+        -6.513238906860352,
+        1.1970329284667969,
+        24.3724422454834
+      ],
+      "dimensions": [
+        0.6400003433227539,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i19",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i20",
+      "translation": [
+        2.510024070739746,
+        1.1979544162750244,
+        24.823972702026367
+      ],
+      "dimensions": [
+        0.6399998664855957,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i20",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i21",
+      "translation": [
+        5.182519435882568,
+        1.1978437900543213,
+        31.368375778198242
+      ],
+      "dimensions": [
+        0.6400003433227539,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i21",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PalmTree_i22",
+      "translation": [
+        -25.223526000976562,
+        2.051276922225952,
+        28.99622344970703
+      ],
+      "dimensions": [
+        0.6399993896484375,
+        2.4000000953674316,
+        0.6399993896484375
+      ],
+      "triangles": 44,
+      "source_object": "PalmTree_i22",
+      "collider_type": "cylinder",
+      "collision_group": "VEGETATION",
+      "is_static": true,
+      "radius": 0.32
+    },
+    {
+      "name": "COL_PF3_Blueprint_Awning",
+      "translation": [
+        12.050000190734863,
+        1.3919991254806519,
+        -3.398749828338623
+      ],
+      "dimensions": [
+        1.9850006103515625,
+        2.680000066757202,
+        0.4174997806549072
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Blueprint_Awning",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Caravan_Welcome",
+      "translation": [
+        -6.519999980926514,
+        1.4370002746582031,
+        17.178646087646484
+      ],
+      "dimensions": [
+        1.4800004959106445,
+        2.869999885559082,
+        0.5172939300537109
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Caravan_Welcome",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Courier_Tower",
+      "translation": [
+        21.84000015258789,
+        1.4986679553985596,
+        16.526737213134766
+      ],
+      "dimensions": [
+        1.4599990844726562,
+        2.9958572387695312,
+        1.543473243713379
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Courier_Tower",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Cushioned_Bench",
+      "translation": [
+        -10.527044296264648,
+        0.4769968092441559,
+        23.385000228881836
+      ],
+      "dimensions": [
+        1.50408935546875,
+        0.949999988079071,
+        0.970001220703125
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Cushioned_Bench",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Dispatch",
+      "translation": [
+        20.31999969482422,
+        0.8169965147972107,
+        17.182498931884766
+      ],
+      "dimensions": [
+        1.2700004577636719,
+        1.6299998760223389,
+        0.1750011444091797
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Dispatch",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Drafting_Table",
+      "translation": [
+        12.050000190734863,
+        0.6119990944862366,
+        -2.6700000762939453
+      ],
+      "dimensions": [
+        1.5300006866455078,
+        1.1200000047683716,
+        0.8000001907348633
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Drafting_Table",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Hearth",
+      "translation": [
+        -10.485580444335938,
+        0.46212056279182434,
+        24.48004913330078
+      ],
+      "dimensions": [
+        1.249007225036621,
+        0.9202473759651184,
+        1.2487716674804688
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Hearth",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Horn_Anvil",
+      "translation": [
+        -22.92767906188965,
+        0.47735679149627686,
+        -5.429999828338623
+      ],
+      "dimensions": [
+        0.7253608703613281,
+        0.9507148265838623,
+        0.4181804656982422
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Horn_Anvil",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Kiln",
+      "translation": [
+        -23.979999542236328,
+        1.161995530128479,
+        -4.943688869476318
+      ],
+      "dimensions": [
+        1.0156745910644531,
+        2.319999933242798,
+        1.0826997756958008
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Kiln",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Nomad_Pavilion",
+      "translation": [
+        -12.170000076293945,
+        0.9763116836547852,
+        23.99250030517578
+      ],
+      "dimensions": [
+        2.3309402465820312,
+        1.9927856922149658,
+        2.3050003051757812
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Nomad_Pavilion",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Postal_Box",
+      "translation": [
+        19.923377990722656,
+        1.002000331878662,
+        16.348121643066406
+      ],
+      "dimensions": [
+        0.9232425689697266,
+        2.0,
+        0.7762432098388672
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Postal_Box",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Slatted_Crate0",
+      "translation": [
+        13.739999771118164,
+        0.7519990801811218,
+        -2.9901785850524902
+      ],
+      "dimensions": [
+        0.7900009155273438,
+        1.399999976158142,
+        0.8396422863006592
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Slatted_Crate0",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Smith_Bench",
+      "translation": [
+        -22.360000610351562,
+        1.1519993543624878,
+        -4.860000133514404
+      ],
+      "dimensions": [
+        1.529998779296875,
+        2.299999952316284,
+        0.9399995803833008
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Smith_Bench",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_PF3_Trailpost",
+      "translation": [
+        -5.179999828338623,
+        1.1820002794265747,
+        17.090328216552734
+      ],
+      "dimensions": [
+        1.1599998474121094,
+        2.359999895095825,
+        0.32065773010253906
+      ],
+      "triangles": 12,
+      "source_object": "PF3_Trailpost",
+      "collider_type": "cuboid",
+      "collision_group": "PROPS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i00",
+      "translation": [
+        -37.97148895263672,
+        -1.2315735816955566,
+        -17.14926528930664
+      ],
+      "dimensions": [
+        11.169593811035156,
+        10.463147163391113,
+        13.276195526123047
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i00",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i01",
+      "translation": [
+        -33.9107780456543,
+        -0.04164528846740723,
+        -20.626678466796875
+      ],
+      "dimensions": [
+        6.474937438964844,
+        8.083290100097656,
+        8.597984313964844
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i01",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i02",
+      "translation": [
+        -31.272586822509766,
+        -0.25008702278137207,
+        -31.210874557495117
+      ],
+      "dimensions": [
+        10.908027648925781,
+        8.500173568725586,
+        10.335132598876953
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i02",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i03",
+      "translation": [
+        -30.644287109375,
+        0.7304644584655762,
+        -25.05506134033203
+      ],
+      "dimensions": [
+        7.329414367675781,
+        6.539071083068848,
+        7.626720428466797
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i03",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i04",
+      "translation": [
+        -28.40471076965332,
+        1.0356054306030273,
+        -18.80142593383789
+      ],
+      "dimensions": [
+        4.248600006103516,
+        5.047981262207031,
+        4.1492767333984375
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i04",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i05",
+      "translation": [
+        -2.875586986541748,
+        1.1382005214691162,
+        -24.93939971923828
+      ],
+      "dimensions": [
+        6.2522993087768555,
+        5.723598957061768,
+        6.74169921875
+      ],
+      "triangles": 32,
+      "source_object": "Rock_i05",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i06",
+      "translation": [
+        -9.78314208984375,
+        0.6571193933486938,
+        -22.6025447845459
+      ],
+      "dimensions": [
+        3.200855255126953,
+        3.1859195232391357,
+        3.320384979248047
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i06",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i07",
+      "translation": [
+        12.43238353729248,
+        0.7240318655967712,
+        -26.575307846069336
+      ],
+      "dimensions": [
+        3.5389938354492188,
+        3.5774240493774414,
+        3.978160858154297
+      ],
+      "triangles": 32,
+      "source_object": "Rock_i07",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i08",
+      "translation": [
+        47.23662567138672,
+        1.799206018447876,
+        -10.39645004272461
+      ],
+      "dimensions": [
+        7.0067138671875,
+        4.401587963104248,
+        7.68946647644043
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i08",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i09",
+      "translation": [
+        47.56505584716797,
+        0.9139789342880249,
+        -5.544037818908691
+      ],
+      "dimensions": [
+        6.3178863525390625,
+        6.172041893005371,
+        6.14393424987793
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i09",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i10",
+      "translation": [
+        42.72562789916992,
+        0.392544150352478,
+        13.815027236938477
+      ],
+      "dimensions": [
+        6.999847412109375,
+        7.214911460876465,
+        7.859516143798828
+      ],
+      "triangles": 28,
+      "source_object": "Rock_i10",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i11",
+      "translation": [
+        35.84205627441406,
+        0.9263820052146912,
+        2.817791700363159
+      ],
+      "dimensions": [
+        4.8529205322265625,
+        4.545886993408203,
+        4.430969715118408
+      ],
+      "triangles": 32,
+      "source_object": "Rock_i11",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i12",
+      "translation": [
+        -37.36920928955078,
+        0.42076945304870605,
+        24.63262939453125
+      ],
+      "dimensions": [
+        11.205411911010742,
+        7.158461093902588,
+        10.380622863769531
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i12",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i13",
+      "translation": [
+        -40.40169906616211,
+        0.9873162508010864,
+        18.454431533813477
+      ],
+      "dimensions": [
+        4.946922302246094,
+        4.878305435180664,
+        5.860321044921875
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i13",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i14",
+      "translation": [
+        -17.240367889404297,
+        0.8311234712600708,
+        37.81074905395508
+      ],
+      "dimensions": [
+        10.434822082519531,
+        6.3377532958984375,
+        10.35235595703125
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i14",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i15",
+      "translation": [
+        -25.966201782226562,
+        0.5931710600852966,
+        3.704763412475586
+      ],
+      "dimensions": [
+        3.5493698120117188,
+        2.8482794761657715,
+        3.0788936614990234
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i15",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i16",
+      "translation": [
+        18.05736541748047,
+        0.7497565746307373,
+        30.298851013183594
+      ],
+      "dimensions": [
+        9.376411437988281,
+        6.500486850738525,
+        10.196556091308594
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i16",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i17",
+      "translation": [
+        8.532075881958008,
+        0.4940704107284546,
+        27.00531768798828
+      ],
+      "dimensions": [
+        3.47365140914917,
+        2.424473285675049,
+        3.5187950134277344
+      ],
+      "triangles": 28,
+      "source_object": "Rock_i17",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i18",
+      "translation": [
+        -6.844436168670654,
+        0.394272118806839,
+        7.931052207946777
+      ],
+      "dimensions": [
+        3.086764335632324,
+        1.9115517139434814,
+        2.9966487884521484
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i18",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i19",
+      "translation": [
+        -32.45061492919922,
+        0.1974632441997528,
+        -10.054927825927734
+      ],
+      "dimensions": [
+        1.5884628295898438,
+        0.9756610989570618,
+        1.2600135803222656
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i19",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i20",
+      "translation": [
+        -39.955909729003906,
+        0.3673423230648041,
+        -4.861320495605469
+      ],
+      "dimensions": [
+        3.0850067138671875,
+        1.7866735458374023,
+        2.9618492126464844
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i20",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i21",
+      "translation": [
+        -40.134910583496094,
+        0.3295394778251648,
+        3.213627338409424
+      ],
+      "dimensions": [
+        1.6933135986328125,
+        1.582377552986145,
+        1.9239501953125
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i21",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i22",
+      "translation": [
+        -39.57422637939453,
+        0.5219449400901794,
+        13.759493827819824
+      ],
+      "dimensions": [
+        3.244720458984375,
+        2.544182777404785,
+        3.185983657836914
+      ],
+      "triangles": 28,
+      "source_object": "Rock_i22",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i23",
+      "translation": [
+        21.962677001953125,
+        0.4034908711910248,
+        -4.599432945251465
+      ],
+      "dimensions": [
+        2.7120437622070312,
+        1.9799864292144775,
+        2.6600706577301025
+      ],
+      "triangles": 32,
+      "source_object": "Rock_i23",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i24",
+      "translation": [
+        33.73834228515625,
+        0.2957037687301636,
+        -27.481910705566406
+      ],
+      "dimensions": [
+        2.2166213989257812,
+        1.4336638450622559,
+        2.1960067749023438
+      ],
+      "triangles": 40,
+      "source_object": "Rock_i24",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i25",
+      "translation": [
+        32.92421340942383,
+        0.3496744632720947,
+        23.281341552734375
+      ],
+      "dimensions": [
+        3.0913543701171875,
+        1.7277331352233887,
+        2.735137939453125
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i25",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i26",
+      "translation": [
+        34.23318862915039,
+        0.2857106924057007,
+        17.114105224609375
+      ],
+      "dimensions": [
+        2.02264404296875,
+        1.3896350860595703,
+        1.9681320190429688
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i26",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i27",
+      "translation": [
+        4.605188369750977,
+        0.2883470952510834,
+        -26.09389877319336
+      ],
+      "dimensions": [
+        1.8391649723052979,
+        1.384580373764038,
+        1.9166488647460938
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i27",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i28",
+      "translation": [
+        -24.558399200439453,
+        0.19883620738983154,
+        18.770063400268555
+      ],
+      "dimensions": [
+        1.461090087890625,
+        0.969212532043457,
+        1.4390411376953125
+      ],
+      "triangles": 32,
+      "source_object": "Rock_i28",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i29",
+      "translation": [
+        13.634490966796875,
+        0.19762815535068512,
+        -27.577880859375
+      ],
+      "dimensions": [
+        1.4988059997558594,
+        0.9697892665863037,
+        1.4973526000976562
+      ],
+      "triangles": 32,
+      "source_object": "Rock_i29",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i30",
+      "translation": [
+        -12.79486083984375,
+        0.14374488592147827,
+        -15.859524726867676
+      ],
+      "dimensions": [
+        0.9648704528808594,
+        0.6969199180603027,
+        0.9172687530517578
+      ],
+      "triangles": 44,
+      "source_object": "Rock_i30",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Rock_i31",
+      "translation": [
+        37.5528450012207,
+        0.4278370141983032,
+        7.344300746917725
+      ],
+      "dimensions": [
+        2.0769729614257812,
+        2.1139323711395264,
+        2.2599687576293945
+      ],
+      "triangles": 36,
+      "source_object": "Rock_i31",
+      "collider_type": "convex_hull",
+      "collision_group": "BOUNDARY",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_01",
+      "translation": [
+        -20.549999237060547,
+        1.274999976158142,
+        -16.90772819519043
+      ],
+      "dimensions": [
+        6.046592712402344,
+        2.549999952316284,
+        1.112823486328125
+      ],
+      "triangles": 20,
+      "source_object": "Wall_01",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_03",
+      "translation": [
+        27.325000762939453,
+        1.274999976158142,
+        -5.0356950759887695
+      ],
+      "dimensions": [
+        4.7047271728515625,
+        2.549999952316284,
+        3.0910816192626953
+      ],
+      "triangles": 20,
+      "source_object": "Wall_03",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_04",
+      "translation": [
+        16.450000762939453,
+        1.274999976158142,
+        -16.705522537231445
+      ],
+      "dimensions": [
+        3.489879608154297,
+        2.549999952316284,
+        4.812458038330078
+      ],
+      "triangles": 20,
+      "source_object": "Wall_04",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_06",
+      "translation": [
+        -17.61862564086914,
+        1.274999976158142,
+        17.85382843017578
+      ],
+      "dimensions": [
+        13.104095458984375,
+        2.549999952316284,
+        4.323974609375
+      ],
+      "triangles": 24,
+      "source_object": "Wall_06",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_07",
+      "translation": [
+        -1.3500001430511475,
+        1.274999976158142,
+        21.30251693725586
+      ],
+      "dimensions": [
+        7.917893886566162,
+        2.549999952316284,
+        2.1607437133789062
+      ],
+      "triangles": 24,
+      "source_object": "Wall_07",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_08",
+      "translation": [
+        32.01293182373047,
+        1.274999976158142,
+        15.227485656738281
+      ],
+      "dimensions": [
+        13.325859069824219,
+        2.5500004291534424,
+        12.484687805175781
+      ],
+      "triangles": 24,
+      "source_object": "Wall_08",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_09",
+      "translation": [
+        30.450000762939453,
+        1.274999976158142,
+        4.883098602294922
+      ],
+      "dimensions": [
+        6.873847961425781,
+        2.549999952316284,
+        2.705007314682007
+      ],
+      "triangles": 16,
+      "source_object": "Wall_09",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_10",
+      "translation": [
+        12.610797882080078,
+        1.274999976158142,
+        7.451519012451172
+      ],
+      "dimensions": [
+        10.631671905517578,
+        2.549999952316284,
+        0.89788818359375
+      ],
+      "triangles": 24,
+      "source_object": "Wall_10",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_11",
+      "translation": [
+        -35.953311920166016,
+        1.2750000953674316,
+        2.2606399059295654
+      ],
+      "dimensions": [
+        6.135795593261719,
+        2.5500001907348633,
+        5.4636969566345215
+      ],
+      "triangles": 24,
+      "source_object": "Wall_11",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_Wall_12",
+      "translation": [
+        -29.424999237060547,
+        1.274999976158142,
+        -4.181152820587158
+      ],
+      "dimensions": [
+        6.004478454589844,
+        2.549999952316284,
+        1.181746482849121
+      ],
+      "triangles": 16,
+      "source_object": "Wall_12",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    },
+    {
+      "name": "COL_WaterTower_01",
+      "translation": [
+        -21.399999618530273,
+        4.244837284088135,
+        -20.447975158691406
+      ],
+      "dimensions": [
+        2.7104415893554688,
+        8.51032543182373,
+        2.7104415893554688
+      ],
+      "triangles": 28,
+      "source_object": "WaterTower_01",
+      "collider_type": "convex_hull",
+      "collision_group": "BUILDINGS",
+      "is_static": true
+    }
+  ],
+  "statistics": {
+    "world": {
+      "bytes": 16650552,
+      "nodes": 381,
+      "meshes": 96,
+      "meshInstances": 375,
+      "triangles": 324325,
+      "uniqueTriangles": 153760,
+      "materials": 28,
+      "images": 63,
+      "textures": 63,
+      "imageBytes": 9077771,
+      "sizes": {
+        "(512, 512)": 21,
+        "(1024, 1024)": 21,
+        "(64, 64)": 21
+      },
+      "clips": [],
+      "joints": []
+    },
+    "explorer": {
+      "bytes": 289552,
+      "nodes": 27,
+      "meshes": 5,
+      "meshInstances": 5,
+      "triangles": 6152,
+      "uniqueTriangles": 6152,
+      "materials": 8,
+      "images": 0,
+      "textures": 0,
+      "imageBytes": 0,
+      "sizes": {},
+      "clips": [
+        "Idle",
+        "Interact",
+        "Run",
+        "Walk",
+        "Wave"
+      ],
+      "joints": [
+        20
+      ]
+    },
+    "colliders": {
+      "bytes": 1509916,
+      "nodes": 175,
+      "meshes": 175,
+      "meshInstances": 175,
+      "triangles": 23796,
+      "uniqueTriangles": 23796,
+      "materials": 0,
+      "images": 0,
+      "textures": 0,
+      "imageBytes": 0,
+      "sizes": {},
+      "clips": [],
+      "joints": []
+    }
+  },
+  "navigation": {
+    "spacing": 0.5,
+    "clearance": 0.47,
+    "pathsGLTF": {
+      "INTRODUCTION": [
+        [
+          -4.5,
+          0.024997711181640625,
+          15.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          15.5
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          16.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          16.5
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          17.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          17.5
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          18.0
+        ],
+        [
+          -4.5,
+          0.045001983642578125,
+          18.0
+        ],
+        [
+          -5.0,
+          0.040004730224609375,
+          18.0
+        ],
+        [
+          -5.5,
+          0.04000091552734375,
+          18.0
+        ],
+        [
+          -6.0,
+          0.04000091552734375,
+          18.0
+        ],
+        [
+          -6.0,
+          0.04000091552734375,
+          18.5
+        ]
+      ],
+      "PROJECTS": [
+        [
+          -4.5,
+          0.024997711181640625,
+          15.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -3.5,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -3.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -2.5,
+          0.0500030517578125,
+          15.0
+        ],
+        [
+          -2.0,
+          0.0500030517578125,
+          15.0
+        ],
+        [
+          -2.0,
+          0.049999237060546875,
+          14.5
+        ],
+        [
+          -1.5,
+          0.0500030517578125,
+          14.5
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          14.0
+        ],
+        [
+          -1.0,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          -0.5,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          0.0,
+          0.049999237060546875,
+          14.0
+        ],
+        [
+          0.5,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          1.0,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          1.5,
+          0.02500152587890625,
+          14.0
+        ],
+        [
+          2.0,
+          -3.814697265625e-06,
+          14.0
+        ],
+        [
+          2.5,
+          0.0,
+          14.0
+        ],
+        [
+          2.5,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          3.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          3.5,
+          0.0,
+          13.5
+        ],
+        [
+          3.5,
+          3.814697265625e-06,
+          13.0
+        ],
+        [
+          3.5,
+          3.814697265625e-06,
+          12.5
+        ],
+        [
+          3.5,
+          0.0,
+          12.0
+        ],
+        [
+          3.5,
+          0.0,
+          11.5
+        ],
+        [
+          3.5,
+          0.0,
+          11.0
+        ],
+        [
+          3.5,
+          0.0,
+          10.5
+        ],
+        [
+          3.5,
+          0.0,
+          10.0
+        ],
+        [
+          3.5,
+          0.0,
+          9.5
+        ],
+        [
+          3.5,
+          0.0,
+          9.0
+        ],
+        [
+          3.5,
+          0.0,
+          8.5
+        ],
+        [
+          4.0,
+          -3.814697265625e-06,
+          8.5
+        ],
+        [
+          4.5,
+          -3.814697265625e-06,
+          8.5
+        ],
+        [
+          5.0,
+          -3.814697265625e-06,
+          8.5
+        ],
+        [
+          5.5,
+          -3.814697265625e-06,
+          8.5
+        ],
+        [
+          5.5,
+          -3.814697265625e-06,
+          8.0
+        ],
+        [
+          5.5,
+          0.0,
+          7.5
+        ],
+        [
+          5.5,
+          0.0,
+          7.0
+        ],
+        [
+          5.5,
+          -3.814697265625e-06,
+          6.5
+        ],
+        [
+          5.5,
+          -3.814697265625e-06,
+          6.0
+        ],
+        [
+          5.5,
+          -3.814697265625e-06,
+          5.5
+        ],
+        [
+          5.5,
+          0.024997711181640625,
+          5.0
+        ],
+        [
+          5.5,
+          0.04999542236328125,
+          4.5
+        ],
+        [
+          6.0,
+          0.024993896484375,
+          4.5
+        ],
+        [
+          6.5,
+          0.024993896484375,
+          4.5
+        ],
+        [
+          7.0,
+          0.024997711181640625,
+          4.5
+        ],
+        [
+          7.5,
+          3.814697265625e-06,
+          4.5
+        ],
+        [
+          8.0,
+          7.62939453125e-06,
+          4.5
+        ],
+        [
+          8.5,
+          7.62939453125e-06,
+          4.5
+        ],
+        [
+          9.0,
+          7.62939453125e-06,
+          4.5
+        ],
+        [
+          9.0,
+          3.814697265625e-06,
+          4.0
+        ],
+        [
+          9.0,
+          0.02500152587890625,
+          3.5
+        ],
+        [
+          9.0,
+          0.049999237060546875,
+          3.0
+        ],
+        [
+          9.0,
+          0.0500030517578125,
+          2.5
+        ],
+        [
+          9.0,
+          0.0500030517578125,
+          2.0
+        ],
+        [
+          9.0,
+          0.0500030517578125,
+          1.5
+        ],
+        [
+          9.0,
+          0.049999237060546875,
+          1.0
+        ],
+        [
+          9.0,
+          0.049999237060546875,
+          0.5
+        ],
+        [
+          9.0,
+          0.049999237060546875,
+          -0.0
+        ],
+        [
+          9.0,
+          0.0500030517578125,
+          -0.5
+        ],
+        [
+          9.0,
+          0.0500030517578125,
+          -1.0
+        ],
+        [
+          9.0,
+          0.0500030517578125,
+          -1.5
+        ],
+        [
+          9.5,
+          0.0500030517578125,
+          -1.5
+        ],
+        [
+          10.0,
+          0.04999542236328125,
+          -1.5
+        ],
+        [
+          10.5,
+          0.04999542236328125,
+          -1.5
+        ],
+        [
+          11.0,
+          0.049999237060546875,
+          -1.5
+        ],
+        [
+          11.5,
+          0.04999542236328125,
+          -1.5
+        ],
+        [
+          12.0,
+          0.04999542236328125,
+          -1.5
+        ],
+        [
+          12.5,
+          0.04999542236328125,
+          -1.5
+        ],
+        [
+          12.5,
+          0.04999542236328125,
+          -1.0
+        ]
+      ],
+      "TECHNICAL_SKILLS": [
+        [
+          -4.5,
+          0.024997711181640625,
+          15.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -3.5,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -3.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -2.5,
+          0.0500030517578125,
+          15.0
+        ],
+        [
+          -2.0,
+          0.0500030517578125,
+          15.0
+        ],
+        [
+          -2.0,
+          0.049999237060546875,
+          14.5
+        ],
+        [
+          -1.5,
+          0.0500030517578125,
+          14.5
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          14.0
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          13.5
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          13.0
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          12.5
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          12.0
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          11.5
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          11.0
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          10.5
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          10.0
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          9.5
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          9.0
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          8.5
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          8.0
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          7.5
+        ],
+        [
+          -1.5,
+          0.0500030517578125,
+          7.0
+        ],
+        [
+          -1.5,
+          0.0500030517578125,
+          6.5
+        ],
+        [
+          -1.5,
+          0.024997711181640625,
+          6.0
+        ],
+        [
+          -1.5,
+          0.02500152587890625,
+          5.5
+        ],
+        [
+          -1.5,
+          0.02500152587890625,
+          5.0
+        ],
+        [
+          -1.5,
+          0.024993896484375,
+          4.5
+        ],
+        [
+          -1.5,
+          0.04999542236328125,
+          4.0
+        ],
+        [
+          -1.5,
+          0.0500030517578125,
+          3.5
+        ],
+        [
+          -2.0,
+          0.0500030517578125,
+          3.5
+        ],
+        [
+          -2.5,
+          0.024997711181640625,
+          3.5
+        ],
+        [
+          -3.0,
+          0.02500152587890625,
+          3.5
+        ],
+        [
+          -3.0,
+          0.0500030517578125,
+          3.0
+        ],
+        [
+          -3.0,
+          0.0500030517578125,
+          2.5
+        ],
+        [
+          -3.0,
+          0.0500030517578125,
+          2.0
+        ],
+        [
+          -3.0,
+          0.0500030517578125,
+          1.5
+        ],
+        [
+          -3.5,
+          0.049999237060546875,
+          1.5
+        ],
+        [
+          -3.5,
+          0.04999542236328125,
+          1.0
+        ],
+        [
+          -4.0,
+          0.049991607666015625,
+          1.0
+        ],
+        [
+          -4.5,
+          0.024993896484375,
+          1.0
+        ],
+        [
+          -4.5,
+          0.02500152587890625,
+          0.5
+        ],
+        [
+          -4.5,
+          0.0500030517578125,
+          -0.0
+        ],
+        [
+          -4.5,
+          0.0500030517578125,
+          -0.5
+        ],
+        [
+          -4.5,
+          0.049999237060546875,
+          -1.0
+        ],
+        [
+          -4.5,
+          0.04999542236328125,
+          -1.5
+        ],
+        [
+          -4.5,
+          0.04999542236328125,
+          -2.0
+        ],
+        [
+          -4.5,
+          0.04999542236328125,
+          -2.5
+        ],
+        [
+          -4.5,
+          0.0500030517578125,
+          -3.0
+        ],
+        [
+          -5.0,
+          0.0500030517578125,
+          -3.0
+        ],
+        [
+          -5.5,
+          0.02500152587890625,
+          -3.0
+        ],
+        [
+          -5.5,
+          0.02500152587890625,
+          -3.5
+        ],
+        [
+          -5.5,
+          0.049999237060546875,
+          -4.0
+        ],
+        [
+          -6.0,
+          0.049999237060546875,
+          -4.0
+        ],
+        [
+          -6.5,
+          0.02500152587890625,
+          -4.0
+        ],
+        [
+          -7.0,
+          3.814697265625e-06,
+          -4.0
+        ],
+        [
+          -7.5,
+          0.0,
+          -4.0
+        ],
+        [
+          -8.0,
+          0.0,
+          -4.0
+        ],
+        [
+          -8.0,
+          0.0,
+          -4.5
+        ],
+        [
+          -8.0,
+          0.0,
+          -5.0
+        ],
+        [
+          -8.0,
+          0.029998779296875,
+          -5.5
+        ],
+        [
+          -8.5,
+          0.03000640869140625,
+          -5.5
+        ],
+        [
+          -8.5,
+          0.05999755859375,
+          -6.0
+        ],
+        [
+          -9.0,
+          0.05999755859375,
+          -6.0
+        ],
+        [
+          -9.0,
+          0.05999755859375,
+          -6.5
+        ],
+        [
+          -9.5,
+          0.029998779296875,
+          -6.5
+        ],
+        [
+          -10.0,
+          0.029998779296875,
+          -6.5
+        ],
+        [
+          -10.0,
+          0.060001373291015625,
+          -7.0
+        ],
+        [
+          -10.5,
+          0.060001373291015625,
+          -7.0
+        ],
+        [
+          -11.0,
+          0.060001373291015625,
+          -7.0
+        ],
+        [
+          -11.0,
+          0.060001373291015625,
+          -7.5
+        ],
+        [
+          -11.5,
+          0.029998779296875,
+          -7.5
+        ],
+        [
+          -12.0,
+          0.030002593994140625,
+          -7.5
+        ],
+        [
+          -12.0,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -12.5,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -13.0,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -13.5,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -14.0,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -14.5,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -15.0,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -15.5,
+          0.06000518798828125,
+          -8.0
+        ],
+        [
+          -16.0,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -16.5,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -17.0,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -17.5,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -18.0,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -18.5,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -19.0,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -19.5,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -20.0,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -20.5,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -21.0,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -21.5,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -22.0,
+          0.060001373291015625,
+          -8.0
+        ],
+        [
+          -22.5,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -23.0,
+          0.05999755859375,
+          -8.0
+        ],
+        [
+          -23.0,
+          0.060001373291015625,
+          -7.5
+        ],
+        [
+          -23.0,
+          0.06000518798828125,
+          -7.0
+        ]
+      ],
+      "ABOUT_ME": [
+        [
+          -4.5,
+          0.024997711181640625,
+          15.0
+        ],
+        [
+          -5.0,
+          -3.814697265625e-06,
+          15.0
+        ],
+        [
+          -5.5,
+          -3.814697265625e-06,
+          15.0
+        ],
+        [
+          -6.0,
+          -3.814697265625e-06,
+          15.0
+        ],
+        [
+          -6.5,
+          0.0,
+          15.0
+        ],
+        [
+          -7.0,
+          7.62939453125e-06,
+          15.0
+        ],
+        [
+          -7.5,
+          0.0,
+          15.0
+        ],
+        [
+          -8.0,
+          -3.814697265625e-06,
+          15.0
+        ],
+        [
+          -8.5,
+          0.0,
+          15.0
+        ],
+        [
+          -9.0,
+          0.0,
+          15.0
+        ],
+        [
+          -9.0,
+          0.0,
+          15.5
+        ],
+        [
+          -9.0,
+          0.0,
+          16.0
+        ],
+        [
+          -9.0,
+          0.0,
+          16.5
+        ],
+        [
+          -9.0,
+          0.0,
+          17.0
+        ],
+        [
+          -9.0,
+          0.0,
+          17.5
+        ],
+        [
+          -9.0,
+          0.0,
+          18.0
+        ],
+        [
+          -9.0,
+          0.020000457763671875,
+          18.5
+        ],
+        [
+          -9.0,
+          0.04000091552734375,
+          19.0
+        ],
+        [
+          -9.0,
+          0.04000091552734375,
+          19.5
+        ],
+        [
+          -9.0,
+          0.039997100830078125,
+          20.0
+        ],
+        [
+          -9.0,
+          0.01999664306640625,
+          20.5
+        ],
+        [
+          -9.0,
+          0.0,
+          21.0
+        ],
+        [
+          -9.0,
+          3.814697265625e-06,
+          21.5
+        ],
+        [
+          -9.0,
+          7.62939453125e-06,
+          22.0
+        ],
+        [
+          -9.0,
+          3.814697265625e-06,
+          22.5
+        ],
+        [
+          -9.0,
+          0.0,
+          23.0
+        ],
+        [
+          -9.0,
+          0.0,
+          23.5
+        ],
+        [
+          -9.0,
+          -3.814697265625e-06,
+          24.0
+        ],
+        [
+          -9.0,
+          0.0,
+          24.5
+        ],
+        [
+          -9.0,
+          0.0,
+          25.0
+        ],
+        [
+          -9.0,
+          0.0,
+          25.5
+        ],
+        [
+          -9.5,
+          0.0,
+          25.5
+        ],
+        [
+          -9.5,
+          0.0,
+          26.0
+        ],
+        [
+          -10.0,
+          0.0,
+          26.0
+        ],
+        [
+          -10.5,
+          0.0,
+          26.0
+        ],
+        [
+          -11.0,
+          0.0,
+          26.0
+        ],
+        [
+          -11.5,
+          0.0,
+          26.0
+        ],
+        [
+          -11.5,
+          0.0,
+          26.5
+        ]
+      ],
+      "CONTACT": [
+        [
+          -4.5,
+          0.024997711181640625,
+          15.0
+        ],
+        [
+          -4.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -3.5,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -3.0,
+          0.049999237060546875,
+          15.0
+        ],
+        [
+          -2.5,
+          0.0500030517578125,
+          15.0
+        ],
+        [
+          -2.0,
+          0.0500030517578125,
+          15.0
+        ],
+        [
+          -2.0,
+          0.049999237060546875,
+          14.5
+        ],
+        [
+          -1.5,
+          0.0500030517578125,
+          14.5
+        ],
+        [
+          -1.5,
+          0.049999237060546875,
+          14.0
+        ],
+        [
+          -1.0,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          -0.5,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          0.0,
+          0.049999237060546875,
+          14.0
+        ],
+        [
+          0.5,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          1.0,
+          0.0500030517578125,
+          14.0
+        ],
+        [
+          1.5,
+          0.02500152587890625,
+          14.0
+        ],
+        [
+          2.0,
+          -3.814697265625e-06,
+          14.0
+        ],
+        [
+          2.5,
+          0.0,
+          14.0
+        ],
+        [
+          2.5,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          3.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          3.5,
+          0.0,
+          13.5
+        ],
+        [
+          4.0,
+          -3.814697265625e-06,
+          13.5
+        ],
+        [
+          4.5,
+          -3.814697265625e-06,
+          13.5
+        ],
+        [
+          5.0,
+          -3.814697265625e-06,
+          13.5
+        ],
+        [
+          5.5,
+          -3.814697265625e-06,
+          13.5
+        ],
+        [
+          6.0,
+          -3.814697265625e-06,
+          13.5
+        ],
+        [
+          6.5,
+          -3.814697265625e-06,
+          13.5
+        ],
+        [
+          7.0,
+          0.0,
+          13.5
+        ],
+        [
+          7.5,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          8.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          8.5,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          9.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          9.5,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          10.0,
+          0.0,
+          13.5
+        ],
+        [
+          10.5,
+          0.0,
+          13.5
+        ],
+        [
+          11.0,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          11.5,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          12.0,
+          0.0,
+          13.5
+        ],
+        [
+          12.5,
+          0.0,
+          13.5
+        ],
+        [
+          13.0,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          13.5,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          14.0,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          14.5,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          15.0,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          15.5,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          16.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          16.5,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          17.0,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          17.5,
+          0.0,
+          13.5
+        ],
+        [
+          18.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          18.5,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          19.0,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          19.5,
+          3.814697265625e-06,
+          13.5
+        ],
+        [
+          20.0,
+          7.62939453125e-06,
+          13.5
+        ],
+        [
+          20.5,
+          0.0,
+          13.5
+        ],
+        [
+          21.0,
+          0.0,
+          13.5
+        ],
+        [
+          21.0,
+          0.0,
+          14.0
+        ],
+        [
+          21.0,
+          0.0,
+          14.5
+        ]
+      ]
+    }
+  }
+}
