@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+*.blend*
+*.tmp
+*.bak
+*.swp
+*.log
+.idea/
+.vscode/
+debug/
+*_debug.*
+~*
