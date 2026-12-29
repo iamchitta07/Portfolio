@@ -7,7 +7,7 @@
     "dev": "next dev",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint .",
-    "format": "oxfmt --write app config lib scripts next.config.ts package.json",
+    "format": "oxfmt --write app components features config lib scripts next.config.ts package.json",
     "start": "next start",
     "validate:assets": "bun scripts/validate-assets.ts"
   },
