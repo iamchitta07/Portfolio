@@ -1,3 +1,5 @@
+import { requestReset } from "@/stores/gameplay";
+import { PhysicsLines } from "./PhysicsLines";
 import { useMemo, useRef, type RefObject } from "react";
 import { useFrame } from "@react-three/fiber";
 import { Box3, Vector3 } from "three";
@@ -5,6 +7,8 @@ import { views, type View } from "@/features/camera/GameplayCamera";
 import type { WorldMetadata } from "@/lib/world-metadata";
 
 export const defaults = {
+  solids: false,
+  capsule: false,
   grid: false,
   axes: false,
   spawn: false,
@@ -44,6 +48,11 @@ export function Inspector({
           {k}
         </label>
       ))}
+      <button className="underline" onClick={requestReset}>
+        Reset player
+      </button>
+      <pre id="physics-stats" />
+      <div className="max-w-52" id="camera-stats" />
       <pre ref={stats} />
     </aside>
   );
@@ -79,6 +88,9 @@ export function WorldDebug({
   });
   return (
     <>
+      {(flags.solids || flags.capsule) && (
+        <PhysicsLines solids={flags.solids} capsule={flags.capsule} />
+      )}
       {flags.grid && <gridHelper args={[150, 150]} position-y={0.08} />}
       {flags.axes && <axesHelper args={[8]} />}
       {flags.bounds && <box3Helper args={[bounds, 0x00ffff]} />}
