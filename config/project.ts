@@ -1,6 +1,7 @@
 export const project = {
-  title: "Chittajit Nath | The Land of Sands",
-  description: "Immersive 3D Developer Portfolio",
+  title: "Chittajit Nath X The Land of Sand 🐫",
+  description:
+    "Explore Chittajit Nath’s software engineering projects, developer tools, and interactive 2D and 3D design work in The Land of Sand.",
 };
 export const sections = [
   "INTRODUCTION",
