@@ -1,0 +1,88 @@
+Introduction:
+Somewhere between logic and imagination, I find my purpose in building things.
+
+I'm Chittajit Nath — a Computer Science student, developer, and perpetual explorer of ideas. I turn curiosity into code, concepts into experiences, and seemingly impossible ideas into experiments worth pursuing. Whether it's understanding the architecture beneath a machine, exploring the possibilities of intelligent systems, or crafting immersive digital worlds, I'm drawn to the art of making things that didn't exist before. I don't just want to learn how technology works; I want to discover what else it can become.
+
+About Me:
+I've never been particularly interested in staying within the boundaries of a single discipline. My curiosity takes me from the fundamentals of computer science and low-level systems to artificial intelligence, software engineering, and the creative possibilities of 3D technology. I enjoy understanding what happens beneath the surface just as much as I enjoy shaping what people eventually see and experience. For me, programming is not merely about writing instructions for machines; it's a way of translating imagination into something tangible.
+
+I'm someone who learns by exploring, builds by experimenting, and grows by questioning what I already know. I find equal satisfaction in solving a complex technical problem, bringing an unconventional idea to life, or discovering a connection between two seemingly unrelated fields. Beyond the screen, I have a deep appreciation for music, culture, and the creative expressions that make technology feel more human.
+
+I don't believe curiosity should have a finish line. There are still countless things I don't understand, technologies I haven't explored, and ideas I haven't brought to life. And that's precisely what keeps me building. I'm not here to have all the answers; I'm here to keep asking better questions and creating things that make the journey worthwhile.
+
+ProfileImage: public/images/profile_picture.webp
+
+Projects:
+1. ctree - Cross-Platform Directory Tree CLI:
+
+Description: `ctree` is a lightweight, cross-platform command-line tool built with Go that visualizes project directory structures in a clean, hierarchical tree format. It helps developers explore nested folders and files effortlessly, with an option to export the generated directory tree into a tree.txt file for documentation and sharing.
+
+Technologies Used:
+- Language: Go (Golang)
+- Core Concepts: File System Traversal, Recursion, CLI Development
+- Libraries: Go Standard Library (os, path/filepath, fmt)
+- Platform Support: Windows & Linux
+- Output: Terminal Tree Visualization, .txt Export
+
+GitHub: https://github.com/iamchitta07/ctree
+CoverImage: public/images/ctree_cover.webp
+
+Portfolio Tags: Go · Golang · CLI Development · Cross-Platform · File System · Developer Tools
+
+2. cGPT — Intelligent Academic RAG Assistant:
+
+Description: `cGPT` is an AI-powered academic assistant designed to help students access and understand university course materials through Retrieval-Augmented Generation (RAG).
+
+It transforms academic PDFs, syllabi, and course documents into a searchable knowledge base, enabling students to ask natural-language questions and receive context-aware answers grounded in their academic resources.
+
+The system combines dense and sparse retrieval, hybrid search, and LLM-powered answer generation to deliver accurate, relevant, and explainable responses.
+
+Technologies Used: 
+- Language: Python
+- Libraries: FastAPI, NextJS
+- LLM Runtime: Ollama
+- Embedding Model: BGE-M3
+- Architecture: Retrieval-Augmented Generation (RAG)
+- Retrieval: Dense Retrieval, Sparse Retrieval, Hybrid Search
+- Data Processing: Text Chunking, Metadata Processing
+- Development: Jupyter Notebook, Modular Python
+
+GitHub: https://github.com/iamchitta07/cGPT
+CoverImage: public/images/cgpt_cover.webp
+
+Profile Tags: Artificial Intelligence · Generative AI · RAG · Python · LLM · Ollama · BGE-M3 · Hybrid Search · Semantic Search · Information Retrieval
+
+3. The Land of Sand — An Interactive Developer Outpost
+
+Description:
+The Land of Sand is an immersive 3D portfolio experience where visitors explore a charming desert outpost and discover the developer’s work through interactive environments. Each destination represents a different part of the journey—from featured projects and technical skills to personal background and contact information—turning a traditional portfolio into a playful, game-inspired adventure.
+
+Technologies used:
+Next.js, React, TypeScript, Three.js, React Three Fiber, React Three Drei, React Three Rapier, Zustand, Zod, Tailwind CSS, Bun.
+
+GitHub: https://github.com/iamchitta07/portfolio
+CoverImage: public/images/the_land_of_sand_cover.webp
+
+Portfolio tags:
+3D Web Experience · Interactive Portfolio · Three.js · React Three Fiber · Next.js · Game UI · Low-Poly Art · WebGL · TypeScript
+
+4. RECstacy-26 — Nebula to Nirvana
+
+Description:
+A visually immersive digital experience crafted for RECstacy-26, the annual cultural festival of the National Institute of Technology Durgapur. Designed to bring the energy of campus festivities into the digital world, the platform combines interactive 3D environments, motion-driven interfaces and rich visual storytelling to create an engaging experience for visitors. From showcasing the festival's identity to exploring its events and experiences, the website transforms a conventional fest portal into a dynamic digital celebration.
+
+Technologies used:- React 19
+- TypeScript
+- Three.js
+- React Three Fiber (R3F)
+- React Three Drei
+- Spline
+- GSAP
+- Framer Motion
+- Tailwind CSS
+- Vite
+
+GitHub: https://github.com/gymkhana-nitdgp/Recstacy-26
+CoverImage: public/images/recstacy_26_ cover.webp
+
+Portfolio Tags: Creative Development · 3D Web Development · Interactive UI · Web Animation · Three.js · React · TypeScript · Frontend Engineering · Immersive Experience · Cultural Festival
