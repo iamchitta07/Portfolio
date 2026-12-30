@@ -38,6 +38,11 @@ export const worldSchema = z.looseObject({
     controller: z.looseObject({
       height: positive,
       radius: positive,
+      cylinderHalfHeight: positive,
+      centerOffset: vec,
+      gravity: z.number().negative(),
+      maxSlopeDegrees: positive,
+      stepHeight: positive,
       walkSpeed: positive,
       runSpeed: positive,
     }),
@@ -80,14 +85,15 @@ export const worldSchema = z.looseObject({
         dimensions: vec,
         triangles: z.int(),
         source_object: z.string(),
-        collision_group: z.string(),
+        collision_group: z.enum(["TERRAIN", "BUILDINGS", "BOUNDARY", "PROPS", "VEGETATION"]),
+        radius: positive.optional(),
         is_static: z.literal(true),
         collider_type: z.enum(["cuboid", "convex_hull", "trimesh", "cylinder"]),
       }),
     )
     .min(1),
   statistics: z.object({ world: stats, explorer: stats, colliders: stats }),
-  navigation: z.record(z.string(), z.unknown()),
+  navigation: z.looseObject({ pathsGLTF: z.record(z.enum(sections), z.array(vec)) }),
 });
 export type WorldMetadata = z.infer<typeof worldSchema>;
 export async function loadWorldMetadata(url: string = assets.metadata): Promise<WorldMetadata> {
