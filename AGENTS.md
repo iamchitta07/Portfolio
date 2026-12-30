@@ -1,3 +1,9 @@
+# The Developer's Outpost
+
+At the start of every chat in this project, read [the full project context](docs/PROJECT_CONTEXT.md) and [current progress](docs/PROGRESS.md). Carry forward the user's design, asset conventions, and development workflow. The original handover is a snapshot. Check newer decisions, progress reports, and the actual repository before relying on phase status.
+
+Use Bun exclusively for package management. Work only on the authorized phase, verify results, and stop before the next phase. Keep progress, decisions, and known issues current for future chats.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
