@@ -50,3 +50,5 @@ next-env.d.ts
 debug/
 *_debug.*
 ~*
+!components/debug/
+docs/phase*
